@@ -299,7 +299,7 @@ function product(p,mi){
       <span class="ic">${x.ic}</span><b>${x.name}</b><small>${x.short}</small></button>`).join("")}</div>`:""}
     <div class="card fade-in" style="${many?"":"margin-top:-26px;position:relative;z-index:4"}">
       <div class="big-time"><div class="ring"><div><b>${m.t}</b><small>минут</small></div></div>
-        <p>${m.name}${m.label?` — ${m.label}`:""}<span>${many?"Способ "+(mi+1)+" из "+p.methods.length:"Главное правило — не размораживать"}</span></p></div>
+        <p>${m.name}${m.label&&m.label.toLowerCase()!==m.name.toLowerCase()?` — ${m.label}`:""}<span>${many?"Способ "+(mi+1)+" из "+p.methods.length:"Главное правило — не размораживать"}</span></p></div>
       <button class="timer-btn" id="startT">${icoT}Запустить таймер на ${m.t} мин</button>
     </div>
     <div class="card fade-in"><h2>Пошагово</h2><ol class="steps">${m.steps.map(s=>`<li>${s}</li>`).join("")}</ol></div>
